@@ -15,6 +15,6 @@ The setup functions will "throw" errors if problems are encountered therefore it
 a stack trace (Get-PSCallStack) will proceed the message that was passed in.
 
 The log will be formatted like:
-    [2017-04-23T16:02:43][ ][VERBOSE][C:\Dev\GitHubProjects\LogProxy\Tests\LogProxy.Tests.ps1:Not In a Function:410][Check Name Length][Owner]
-    or [2017-04-23T16:02:43][ ][VERBOSE][LogProxy.Tests.ps1:Not In a Function:410][Check Name Length][Owner]
+   [2017-04-23T16:02:43][ ][VERBOSE][C:\Dev\GitHubProjects\LogProxy\Tests\LogProxy.Tests.ps1:Not In a Function:410][Check Name Length][Owner]
+   or [2017-04-23T16:02:43][ ][VERBOSE][LogProxy.Tests.ps1:Not In a Function:410][Check Name Length][Owner]
 by default, to change the format change the code in the Write-ToOutput function.
